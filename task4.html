@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Job Application Form</title>
+    <link rel="stylesheet" href="style4.css">
+    <!-- Icons -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<div class="toggle-container">
+    <label class="switch">
+        <input type="checkbox" onclick="toggleDarkMode()">
+        <span class="slider"></span>
+    </label>
+    <span class="mode-text">Dark Mode</span>
+</div>
+
+<div class="form-container">
+    <h2>Job Application</h2>
+
+    <form onsubmit="return validateForm()">
+
+        <div class="input-group">
+            <i class="fas fa-user"></i>
+            <input type="text" id="name" placeholder="Full Name">
+        </div>
+        <div id="nameError" class="error"></div>
+
+        <div class="input-group">
+            <i class="fas fa-envelope"></i>
+            <input type="text" id="email" placeholder="Email Address">
+        </div>
+        <div id="emailError" class="error"></div>
+
+        <div class="input-group">
+            <i class="fas fa-phone"></i>
+            <input type="text" id="phone" placeholder="Phone Number">
+        </div>
+        <div id="phoneError" class="error"></div>
+
+        <div class="input-group">
+            <i class="fas fa-comment"></i>
+            <textarea id="message" placeholder="Why should we hire you?"></textarea>
+        </div>
+        <div id="messageError" class="error"></div>
+
+        <button type="submit">Apply Now</button>
+    </form>
+
+    <div id="successMessage" class="success"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
